@@ -5,7 +5,7 @@
 
 ## 🚀 About Me
 
-- 🎯 Focused on becoming a skilled developer from Class 9  
+- 🎯 Focused on becoming a skilled developer from Class 10  
 - 💻 Building creative web projects and improving design skills  
 - 🧠 Learning Java, C++, Web Development & exploring AI  
 - 🤝 Open to collaborations on web dev & student projects  
